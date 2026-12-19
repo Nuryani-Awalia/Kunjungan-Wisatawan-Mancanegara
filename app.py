@@ -1,4 +1,3 @@
-
 import os
 import json
 import joblib
@@ -20,7 +19,10 @@ st.caption("Model: XGBoost Regressor | Data: 2020-2025")
 
 # Lokasi folder aplikasi
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_DIR = os.path.join(BASE_DIR, "output")
+
+# Pakai folder "output" kalau ada, kalau tidak pakai root repo
+_output_sub = os.path.join(BASE_DIR, "output")
+OUTPUT_DIR = _output_sub if os.path.isdir(_output_sub) else BASE_DIR
 
 # =====================================
 # CEK FILE
@@ -43,11 +45,11 @@ file_hilang = [
 ]
 
 if file_hilang:
-    st.error("Beberapa file tidak ditemukan di folder output:")
+    st.error("Beberapa file tidak ditemukan:")
     for f in file_hilang:
         st.write(f"- {f}")
 
-    st.info("Upload file tersebut ke repository GitHub pada folder output.")
+    st.info(f"Folder yang dicek: {OUTPUT_DIR}")
     st.stop()
 
 # =====================================
