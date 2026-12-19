@@ -1,0 +1,34 @@
+[
+  {
+    "Model": "Naive (bulan lalu)",
+    "MAE": 47.091,
+    "RMSE": 348.302,
+    "R2": 0.87,
+    "WAPE (%)": 27.543,
+    "MAPE total bulanan (%)": 22.453
+  },
+  {
+    "Model": "Regresi Linear",
+    "MAE": 42.011,
+    "RMSE": 309.993,
+    "R2": 0.897,
+    "WAPE (%)": 24.572,
+    "MAPE total bulanan (%)": 19.823
+  },
+  {
+    "Model": "Random Forest",
+    "MAE": 38.782,
+    "RMSE": 257.179,
+    "R2": 0.929,
+    "WAPE (%)": 22.683,
+    "MAPE total bulanan (%)": 19.363
+  },
+  {
+    "Model": "XGBoost (tuned)",
+    "MAE": 35.91,
+    "RMSE": 249.087,
+    "R2": 0.933,
+    "WAPE (%)": 21.003,
+    "MAPE total bulanan (%)": 18.454
+  }
+]

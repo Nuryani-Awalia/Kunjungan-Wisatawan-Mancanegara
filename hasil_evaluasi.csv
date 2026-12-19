@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2,WAPE (%),MAPE total bulanan (%)
+Naive (bulan lalu),47.091,348.302,0.87,27.543,22.453
+Regresi Linear,42.011,309.993,0.897,24.572,19.823
+Random Forest,38.782,257.179,0.929,22.683,19.363
+XGBoost (tuned),35.91,249.087,0.933,21.003,18.454
